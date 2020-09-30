@@ -1,0 +1,4 @@
+#!/bin/bash
+
+cat passwd > input
+sed -i "s/theo1/Wile E. Coyote/g" inp
