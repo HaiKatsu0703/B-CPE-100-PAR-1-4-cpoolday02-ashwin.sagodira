@@ -1,5 +1,0 @@
-#!/bin/bash
-if [ -Z "$1"]
-then grep -c tek students.csv
-else grep -c $1 students.csv
-fi

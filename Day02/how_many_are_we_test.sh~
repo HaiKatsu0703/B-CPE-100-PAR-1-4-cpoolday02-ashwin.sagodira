@@ -1,9 +1,0 @@
-tr '[:space:]' '[\n*]' < students.csv | grep -c PAR print Paris
-tr '[:space:]' '[\n*]' < students.csv | grep -c LIL
-tr '[:space:]' '[\n*]' < students.csv | grep -c STG
-tr '[:space:]' '[\n*]' < students.csv | grep -c TLS
-tr '[:space:]' '[\n*]' < students.csv | grep -c LYN
-tr '[:space:]' '[\n*]' < students.csv | grep -c MAR
-tr '[:space:]' '[\n*]' < students.csv | grep -c MPL
-
-
