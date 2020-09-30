@@ -1,2 +1,2 @@
 #!/bin/bash
-ls -A -B -g | wc -l
+find . -type f | wc -l
