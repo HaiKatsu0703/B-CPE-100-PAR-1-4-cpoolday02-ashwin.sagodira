@@ -1,7 +1,0 @@
-#!/bin/bash
-
-cat passwd > replaced
-sed -i "s/theo1/Wile E. Coyote/g" replaced
-sed -i "s/steven1/Daffy Duck/g" replaced
-sed -i "s/arnaud1/Porky Pig/g" replaced
-sed -i "s/pierre-zean1/Marvin the Martian/g" replaced
